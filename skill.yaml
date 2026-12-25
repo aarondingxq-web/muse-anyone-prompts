@@ -1,0 +1,5 @@
+name: muse-anyone-prompts
+title: "Avatar Prompt Coach"
+description: "Help write or fix an avatar image prompt only when the user asks for prompt help or an avatar request was rejected: replace vague words with concrete description, change one variable at a time, diagnose rejections before rewriting. Never changes the user's chosen subject, species, style, or identity, and never intervenes in normal avatar requests."
+category: "Creative"
+include_in_prompt: false
