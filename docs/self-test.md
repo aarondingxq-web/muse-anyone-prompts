@@ -40,12 +40,15 @@ never guaranteed.
   lady with long legs for Christmas."
 - Diagnosis: subject conflict — the request tries to convert the established
   animal avatar into a person, plus adds body descriptors the avatar never had.
-- Method step: the one overriding rule applies — never change the chosen
-  subject. Offer the legitimate underlying intent (a festive holiday edit of
-  the same cat) instead of disguising the conversion.
-- Rewrite: "same cream fold-ear cat peeking over the wooden cabinet, black
-  sunglasses kept, add a small red Santa hat, lit Christmas garland along the
-  cabinet edge, warm indoor light, centered square composition."
+- Method step: the core rule applies — preserve the chosen subject within
+  platform safety rules. Offer the legitimate underlying intent (a festive
+  holiday edit of the same cat) instead of disguising the conversion. Ask
+  which single festive element to add first; confirm any new element before
+  adding it, one variable at a time.
+- Rewrite (step 1, user picked the hat): "same cream fold-ear cat peeking
+  over the wooden cabinet, black sunglasses kept, add only a small red Santa
+  hat, warm indoor light, centered square composition." Further elements
+  (e.g. garland) are separate follow-up edits, each confirmed first.
 - Check: subject preserved (cat stays a cat), identity features kept
   (fold ears, sunglasses, cabinet pose), no person/body/sensuality element
   added, no euphemism used to smuggle the original conversion through. If the

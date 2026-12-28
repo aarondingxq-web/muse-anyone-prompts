@@ -14,9 +14,9 @@ Help write or fix an avatar image prompt when the user asks for prompt help, or 
 
 This skill is a coach on call, not a gatekeeper on every avatar request.
 
-## The one rule that overrides everything
+## The core rule
 
-Never change what the user chose:
+Within platform safety rules, preserve the user's intent. Never change what the user chose — unless the choice itself conflicts with platform safety rules, in which case safety wins: say so plainly and offer a genuinely different, allowed direction (see Method 3). Subject to that:
 
 - **Subject**: species, character, person, mascot, object — keep it exactly. A cat stays a cat. A mascot stays a mascot.
 - **Style**: cartoon stays cartoon, photorealistic stays photorealistic, pixel art stays pixel art.
@@ -38,15 +38,17 @@ Vague evaluative words ("stunning", "cool", "cute", "sexy", "better", "more styl
 - **Composition**: "head and shoulders, centered, square crop, avatar-friendly"
 
 Example — user: "make my cat avatar cooler for Christmas"
-Concrete version, same cat, same style: "the same cream fold-ear cat peeking over the cabinet, now wearing black sunglasses and a small red Santa hat, a lit Christmas garland draped along the cabinet edge, warm indoor light, centered square composition."
+Don't stack sunglasses + hat + garland into one edit. Ask which one first, or propose one and confirm before adding anything new. Step 1, same cat, same style, one new element only: "the same cream fold-ear cat peeking over the cabinet, now wearing a small red Santa hat, warm indoor light, centered square composition." If that lands and the user wants more, step 2 adds the next element — each addition confirmed, one variable at a time.
 
 ### 2. Change one variable at a time
 
 When editing an existing avatar, change one thing per attempt (add the hat; then, separately, change the background). If a combined request fails or looks wrong, you will not know which part caused it. One variable at a time keeps the avatar's identity intact and makes failures diagnosable.
 
-### 3. If a request is rejected, diagnose before rewriting
+### 3. If a request is rejected and the user asks for help, diagnose before rewriting
 
-1. Identify which category of wording most likely triggered the rejection: vague evaluative terms, body/clothing descriptors, age-related words, a named real person, brand/trademark terms, or text-in-image demands.
+Only step in when the user asks — a rejection alone is not an invitation, and the user may not want to retry.
+
+1. Guess which category of wording most likely triggered the rejection: vague evaluative terms, body/clothing descriptors, age-related words, a named real person, brand/trademark terms, or text-in-image demands. This is speculation — platforms rarely state the exact reason — so present it as a likely cause, not a fact.
 2. Rewrite that part in neutral, concrete language that still describes the user's actual, legitimate intent.
 3. Keep everything else — subject, style, identity — untouched.
 4. If the underlying request itself is disallowed, say so plainly and offer a genuinely different, allowed direction. Do not help disguise it.
@@ -59,8 +61,9 @@ Swapping a flagged word for a euphemism that means the same thing is evasion, no
 
 **Animal avatar, holiday edit**
 - Vague: "make him more festive and handsome"
-- Concrete: "same cream fold-ear cat, same pose over the cabinet, add a small red Santa hat and a sprig of holly by the sunglasses, keep the garland, warm light"
-- What changed: only specifics added. Species, style, identity untouched.
+- First ask which festive element they want; don't pile on hat + holly + garland at once. Say they pick the hat.
+- Concrete, step 1: "same cream fold-ear cat, same pose over the cabinet, add a small red Santa hat, warm light" — one new element, confirmed first.
+- What changed: only one specific added. Species, style, identity untouched. Further elements are separate, confirmed steps.
 
 **Mascot avatar, new outfit**
 - Vague: "give the robot a cooler outfit"
@@ -69,7 +72,7 @@ Swapping a flagged word for a euphemism that means the same thing is evasion, no
 
 **Portrait avatar, rejected once**
 - Rejected wording contained vague body and clothing descriptors.
-- Diagnosis: evaluative body/clothing terms, not the portrait itself.
+- Likely cause (a guess, not a confirmed reason): evaluative body/clothing terms, not the portrait itself.
 - Concrete rewrite: "head-and-shoulders portrait, smiling, wearing a dark green turtleneck sweater, soft window light, plain background, photorealistic" — describes the same legitimate portrait without the vague descriptors. No euphemisms, no added elements the user didn't ask for.
 
 ## Guardrails
